@@ -1,0 +1,89 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at top, #18304a, #090d14 60%);
+  color: #eef8ff;
+}
+
+.container {
+  width: min(92vw, 500px);
+  padding: 1.1rem 1.1rem 1.2rem;
+  border-radius: 16px;
+  background: rgba(9, 18, 29, 0.8);
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(162, 214, 255, 0.2);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+}
+
+h1 {
+  margin: 0 0 0.9rem;
+  text-align: center;
+  font-size: clamp(1.4rem, 2.8vw, 1.9rem);
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin-bottom: 0.7rem;
+}
+
+.toolbar label {
+  font-weight: 600;
+  color: #d8ebfb;
+}
+
+.toolbar select {
+  flex: 1;
+  border: 1px solid rgba(162, 214, 255, 0.35);
+  background: #0f1d2d;
+  color: #eef8ff;
+  border-radius: 10px;
+  padding: 0.5rem 0.6rem;
+  font: inherit;
+}
+
+.hud {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.7rem;
+}
+
+.hud p {
+  margin: 0;
+  font-weight: 700;
+}
+
+canvas {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+  background: repeating-linear-gradient(
+      0deg,
+      rgba(255, 255, 255, 0.035) 0 20px,
+      transparent 20px 40px
+    ),
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.035) 0 20px, transparent 20px 40px),
+    #0d1724;
+  border: 1px solid rgba(162, 214, 255, 0.22);
+}
+
+.instructions {
+  margin: 0.75rem 0 0;
+  font-size: 0.87rem;
+  color: #c3d8ea;
+  text-align: center;
+}
